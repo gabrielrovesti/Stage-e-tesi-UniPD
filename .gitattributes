@@ -1,0 +1,14 @@
+# Fine riga LF per tutti i file di testo
+* text=auto eol=lf
+
+# Gli script batch di Windows vanno estratti con CRLF
+*.bat text eol=crlf
+
+# File binari: nessuna conversione
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.potx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
